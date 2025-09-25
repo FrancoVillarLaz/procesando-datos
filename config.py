@@ -3,16 +3,16 @@ import sys
 
 DB_CONFIG_OLD = {
     'host': 'localhost',
-    'port': 3309,
-    'database': 'test_inncome',
+    'port': 3306,
+    'database': 'test_migration',
     'user': 'root',
     'password': '123'
 }
 
 DB_CONFIG_NEW = {
     'host': 'localhost',
-    'port': 3309,
-    'database': 'test_modulo',
+    'port': 3306,
+    'database': 'test_migration',
     'user': 'root',
     'password': '123'
 }
